@@ -1,0 +1,196 @@
+escala_desempenho:
+  NA:
+    nome: NAO ATENDIDO
+    descricao: NAO REALIZA A HABILIDADE, MESMO COM MEDICAO CONSTANTE
+    nivel_numerico: 1
+    cor: VERMELHO
+  ED:
+    nome: EM DESENVOLVIMENTO
+    descricao: REALIZA COM APOIO DO PROFESSOR, COLEGAS OU MATERIAL CONCRETO
+    nivel_numerico: 2
+    cor: LARANJA
+  AT:
+    nome: ATENDIDO
+    descricao: REALIZA A HABILIDADE COM AUTONOMIA E SEGURANCA
+    nivel_numerico: 3
+    cor: VERDE
+  AV:
+    nome: AVANCADO
+    descricao: REALIZA COM AUTONOMIA, QUALIDADE E AUXILIA OS COLEGAS
+    nivel_numerico: 4
+    cor: DOURADO
+
+hipoteses_escrita:
+  PS: PRE-SILABICO
+  SVS: SILABICO SEM VALOR SONORO
+  SCV: SILABICO COM VALOR SONORO
+  SA: SILABICO-ALFABETICO
+  ALF: ALFABETICO
+
+niveis_raciocinio_matematico:
+  IC:
+    nome: INTUITIVO/CONCRETO
+    descricao: PRECISA DE OBJETOS/DEDOS
+  SI:
+    nome: SIMBOLICO INICIAL
+    descricao: USA NUMEROS, MAS AINDA PRECISA DE APOIO VISUAL
+  OC:
+    nome: OPERATORIO CONCRETO
+    descricao: RESOLVE MENTALMENTE COM APOIO DE REPRESENTACAO
+  OA:
+    nome: OPERATORIO ABSTRATO
+    descricao: RESOLVE COM AUTONOMIA MENTAL
+
+disciplinas:
+  lingua_portuguesa:
+    nome_exibicao: LINGUA PORTUGUESA
+    eixos:
+      leitura_compreensao:
+        nome: LEITURA E COMPREENSAO
+        habilidades:
+          - codigo: LP-LC-01
+            descritor: LOCALIZA INFORMACOES EXPLICITAS EM TEXTOS CURTOS (DATAS, NOMES, LOCAIS)
+            observavel: APONTA NO TEXTO A DATA, O NOME DA PERSONAGEM OU O LUGAR MENCIONADO
+          - codigo: LP-LC-02
+            descritor: IDENTIFICA O ASSUNTO PRINCIPAL DO TEXTO (TEMA CENTRAL)
+            observavel: RESPONDE 'SOBRE O QUE O AUTOR ESTA FALANDO?' OLHANDO TITULO E IMAGENS
+          - codigo: LP-LC-03
+            descritor: INFEREE INFORMACOES E MOTIVACOES DAS PERSONAGENS
+            observavel: DIZ POR QUE A PERSONAGEM FEZ ALGO, MESMO NAO ESTANDO ESCRITO DIRETO
+          - codigo: LP-LC-04
+            descritor: LE E COMPREENDE DIFERENTES GENEROS (CONVITES, POEMAS, TIRINHAS, CARDAPIOS)
+            observavel: RECONHECE O TIPO DE TEXTO E SABE O QUE FAZER COM ELE
+      leitura_multimodal:
+        nome: LEITURA MULTIMODAL
+        habilidades:
+          - codigo: LP-LM-01
+            descritor: RELACIONA IMAGEM E TEXTO (CORRESPONDENCIA CENA E FRASE)
+            observavel: APONTA A FRASE QUE DESCREVE O QUE ESTA ACONTECENDO NA IMAGEM
+          - codigo: LP-LM-02
+            descritor: LE E INTERPRETA TABELAS E QUADROS SIMPLES
+            observavel: ENCONTRA INFORMACAO EM UMA TABELA OU QUADRO DA SALA
+      consciencia_fonologica:
+        nome: CONSCIENCIA FONOLOGICA
+        habilidades:
+          - codigo: LP-CF-01
+            descritor: IDENTIFICA A PRIMEIRA SILABA (PEDACO INICIAL) DE PALAVRAS
+            observavel: DIZ QUAL E A PRIMEIRA SILABA DE 'BOLA', 'CASA', 'DADO'
+          - codigo: LP-CF-02
+            descritor: IDENTIFICA A ULTIMA SILABA (PEDACO FINAL) DE PALAVRAS
+            observavel: DIZ QUAL E A ULTIMA SILABA DE 'BOLA', 'CASA', 'DADO'
+          - codigo: LP-CF-03
+            descritor: RECONHECE RIMAS EM TEXTOS POETICOS E PARLENDAS
+            observavel: APONTA PALAVRAS QUE RIMAM EM UMA PARLENDA OU POEMA
+          - codigo: LP-CF-04
+            descritor: DISCRIMINACAO AUDITIVA (IDENTIFICA PALAVRAS OUVINDAS EM MULTIPLA ESCOLHA)
+            observavel: ESCOLHE A PALAVRA CERTA ENTRE OPCOES OUVINDO O SOM
+      oralidade:
+        nome: ORALIDADE
+        habilidades:
+          - codigo: LP-OR-01
+            descritor: PARTICIPA DE RODAS DE CONVERSA, OUVINDO COM ATENCAO E EMITINDO OPINIAO
+            observavel: FALA NA RODA, ESPERA A VEZ E RESPONDE AO QUE OS COLEGAS DISSERAM
+          - codigo: LP-OR-02
+            descritor: RELATA EXPERIENCIAS VIVIDAS E MEMORIAS, ORGANIZANDO-AS NO TEMPO
+            observavel: CONTA UMA HISTORIA DO COMECO AO FIM, NA ORDEM CERTA
+      escrita:
+        nome: ESCRITA
+        habilidades:
+          - codigo: LP-ES-01
+            descritor: ESCREVE O PROPRIO NOME COM AUTONOMIA
+            observavel: ESCREVE O NOME COMPLETO SEM AJUDA, LETRA POR LETRA
+          - codigo: LP-ES-02
+            descritor: ESCREVE LISTAS E TEXTOS DE MEMORIA (PARLENDAS, ADIVINHAS, CANTIGAS)
+            observavel: ESCREVE UMA LISTA DE COMPRAS OU UMA PARLENDA QUE DECOROU
+          - codigo: LP-ES-03
+            descritor: PRODUZ BILHETES, CONVITES E LEGENDAS (COLETIVO OU COM ESCRIBA)
+            observavel: FAZ UM CONVITE DE ANIVERSARIO OU UMA LEGENDA PARA UM DESENHO
+
+  matematica:
+    nome_exibicao: MATEMATICA
+    eixos:
+      numeros_operacoes:
+        nome: NUMEROS E OPERACOES
+        habilidades:
+          - codigo: MT-NO-01
+            descritor: CONTA QUANTIDADES EXATAS (ATE 20) EM IMAGENS E OBJETOS
+            observavel: CONTA UM A UM ATE 20 SEM PULAR NUMEROS
+          - codigo: MT-NO-02
+            descritor: COMPARA QUANTIDADES (IDENTIFICA MAIOR E MENOR QUANTIDADE)
+            observavel: DIZ QUAL PILHA TEM MAIS TAMPINHAS SEM CONTAR, SO OLHANDO
+          - codigo: MT-NO-03
+            descritor: IDENTIFICA MAIOR E MENOR NUMERO (ORDEM NUMERICA ATE 30)
+            observavel: COLOCA NUMEROS NA ORDEM CERTA E DIZ QUAL E O MAIOR
+          - codigo: MT-NO-04
+            descritor: RESOLVE ADICAO SIMPLE / PROBLEMAS DE JUNTAR QUANTIDADES (EX: 5+4, 8+6)
+            observavel: RESOLVE 'JOAO TINHA 5 BOLAS E GANHOU 4. QUANTAS TEM AGORA?'
+      geometria:
+        nome: GEOMETRIA
+        habilidades:
+          - codigo: MT-GE-01
+            descritor: IDENTIFICA FIGURAS GEOMETRICAS PLANAS EM OBJETOS DO COTIDIANO
+            observavel: APONTA UM CIRCULO NO RELOGIO, UM RETANGULO NA PORTA
+          - codigo: MT-GE-02
+            descritor: IDENTIFICA SOLIDOS GEOMETRICOS EM OBJETOS (CAIXA, POTE)
+            observavel: DIZ QUE A CAIXA DE SAPATO E UM PARALELEPIPEDO, A BOLA E UMA ESFERA
+      grandezas_medidas:
+        nome: GRANDEZAS E MEDIDAS
+        habilidades:
+          - codigo: MT-GM-01
+            descritor: COMPARA ALTURAS (MAIS ALTO / MAIS BAIXO) E COMPRIMENTOS
+            observavel: DIZ QUAL COLEGA E MAIS ALTO, QUAL FITA E MAIS COMPRIDA
+          - codigo: MT-GM-02
+            descritor: COMPARA CAPACIDADES (MAIOR / MENOR VOLUME) EM RECIPIENTES
+            observavel: DIZ QUAL COPO CABE MAIS AGUA
+          - codigo: MT-GM-03
+            descritor: UTILIZA O CALENDARIO (DIAS DA SEMANA, MESES, DATAS DE ANIVERSARIO)
+            observavel: DIZ QUE DIA E HOJE, QUAL O PROXIMO ANIVERSARIO DA TURMA
+          - codigo: MT-GM-04
+            descritor: RECONHECE CEDULAS E MOEDAS DO SISTEMA MONETARIO BRASILEIRO
+            observavel: IDENTIFICA A MOEDA DE 1 REAL E A CEDULA DE 2 REAIS
+      estatistica:
+        nome: ESTATISTICA
+        habilidades:
+          - codigo: MT-ES-01
+            descritor: LE E INTERPRETA TABELAS SIMPLES (PONTUACAO DE JOGOS, PRECOS)
+            observavel: ENCONTRA NA TABELA QUANTOS PONTOS CADA TIME FEZ
+          - codigo: MT-ES-02
+            descritor: LE E INTERPRETA GRAFICOS DE COLUNAS (IDENTIFICA MAIOR/MENOR FREQUENCIA)
+            observavel: DIZ QUAL FRUTA A TURMA MAIS GOSTA OLHANDO O GRAFICO DE COLUNAS
+      algebra:
+        nome: ALGEBRA
+        habilidades:
+          - codigo: MT-AL-01
+            descritor: IDENTIFICA, COMPLETA E CRIA PADROES E SEQUENCIAS (FIGURAS, PESSOAS, ACOES)
+            observavel: CONTINUA UMA SEQUENCIA DE CORES OU FORMAS
+      localizacao_espacial:
+        nome: LOCALIZACAO ESPACIAL
+        habilidades:
+          - codigo: MT-LE-01
+            descritor: IDENTIFICA POSICAO E LOCALIZACAO (EM CIMA, EMBAIXO, ATRAS, AO LADO)
+            observavel: DIZ ONDE ESTA O LIVRO EM RELACAO A MESA
+
+guia_intervencao:
+  lingua_portuguesa:
+    LP-LC-02:
+      quando: NAO IDENTIFICA O ASSUNTO PRINCIPAL DO TEXTO
+      intervencao: LER TEXTOS CURTOS EM VOZ ALTA E PERGUNTAR 'SOBRE O QUE O AUTOR ESTA FALANDO?'. ENSINAR A OLHAR O TITULO E AS IMAGENS COMO PISTAS.
+    LP-LM-01:
+      quando: NAO RELACIONA IMAGEM E TEXTO (CENA E FRASE)
+      intervencao: BRINCAR DE 'MIMICA E LEGENDA'. MOSTRAR UMA FOTO E PEDIR QUE A CRIANCA DITE A FRASE QUE DESCREVE A ACAO EXATA DA IMAGEM.
+    LP-CF-01:
+      quando: ERRO EM CONSCIENCIA FONOLOGICA (SILABAS INICIAIS/FINAIS E RIMAS)
+      intervencao: JOGOS ORAIS DIARIOS. 'BATALHA DAS RIMAS' E 'DETETIVE DE SONS' (ACHAR OBJETOS NA SALA QUE COMECAM COM O SOM DE 'P').
+  matematica:
+    MT-NO-02:
+      quando: ERRO AO COMPARAR QUANTIDADES (MAIOR/MENOR)
+      intervencao: NAO USAR APENAS NUMEROS. USAR PILHAS DE OBJETOS (TAMPINHAS, PALITOS). PEDIR PARA EMPILHAR E COMPARAR VISUALMENTE QUAL TORRE E 'MAIOR' ANTES DE CONTAR.
+    MT-NO-04:
+      quando: ERRO EM ADICAO DE PROBLEMAS (JUNTAR QUANTIDADES)
+      intervencao: VOLTAR PARA O MATERIAL CONCRETO (QVL, ABACO OU PALITOS). ENSINAR A GRIFAR NO TEXTO DO PROBLEMA AS PALAVRAS-CHAVE 'GANHOU', 'JUNTOU', 'COMPROU'.
+    MT-ES-02:
+      quando: DIFICULDADE COM TABELAS E GRAFICOS
+      intervencao: CRIAR GRAFICOS DE COLUNAS NA SALA COM POST-ITS (EX 'FRUTA PREFERIDA DA TURMA'). ENSINAR A CRIANCA A PASSAR O DEDO NA LINHA DO GRAFICO PARA ACHAR A QUANTIDADE EXATA.
+    MT-AL-01:
+      quando: ERRO EM PADROES E SEQUENCIAS
+      intervencao: USAR COLARES DE CONTAS OU BLOCOS LOGICOS. CRIAR UM PADRAO (EX VERMELHO-AZUL-VERMELHO) E PEDIR PARA A CRIANCA CONTINUAR A 'COBRA DE CONTAS'.
